@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "28608137304",
+    "project_id": "huellitas-8c8ea",
+    "storage_bucket": "huellitas-8c8ea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:28608137304:android:83e95582273972a902222d",
+        "android_client_info": {
+          "package_name": "com.example.huellitasapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcEkx7NqCrovAb4CHavPUfiq5U5q4jLGY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
